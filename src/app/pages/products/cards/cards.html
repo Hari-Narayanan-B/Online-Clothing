@@ -1,0 +1,35 @@
+<div class="product-card">
+  <div class="product-image">
+    <img src="{{card.thumbnail}}" alt="{{card.title}}" />
+  </div>
+  <div class="product-details">
+    <h5 class="product-title">{{card.title}}</h5>
+    <div class="product-price">
+      <span class="price">${{card.price}}</span>
+      <br>
+      <span class="original-price" *ngIf="card.discountPercentage">
+        <del>M.R.P: ${{(card.price / (1 - card.discountPercentage/100)).toFixed(2)}}</del>
+      </span>
+      <br>
+      <span class="discount-percentage">{{card.discountPercentage ? card.discountPercentage + '% off' : ''}}</span>
+    </div>
+    <div class="product-rating">
+      <span class="star">&#9733;</span>
+      <span>{{card.rating || '4.5'}}</span>
+      <span class="rating-count">({{card.ratingCount || '1K+'}})</span>
+    </div>
+    <p class="product-description">{{card.description}}</p>
+    <div class="product-extra-info">
+      <div>
+        <strong>Warranty:</strong> {{card.warrantyInformation}}
+      </div>
+      <div>
+        <strong>Shipping:</strong> {{card.shippingInformation}}
+      </div>
+      <div class="status-cart-row">
+        <span><strong>Status:</strong> {{card.availabilityStatus}}</span>
+        <a href="#" class="add-to-cart-btn" routerLink="/product/{{card.id}}">Add to cart<i class="fa-solid fa-cart-shopping"></i></a>
+      </div>
+    </div>
+  </div>
+</div>

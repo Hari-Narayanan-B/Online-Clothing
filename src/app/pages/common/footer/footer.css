@@ -1,0 +1,66 @@
+
+        :root {
+            --light-blue: #e3f2fd;
+            --primary-blue: #2196F3;
+        }
+        .custom-footer {
+            background-color: #E3E6F3;
+            font-size: 0.9rem;
+        }
+        .row{
+            margin: 20px 0;
+        }
+        .footer-heading {
+            color: var(--primary-blue) !important;
+            font-size: 1.1rem;
+            border-bottom: 2px solid var(--primary-blue);
+            display: inline-block;
+            padding-bottom: 0.3rem;
+        }
+
+        .footer-link {
+            color: #455a64 !important;
+            text-decoration: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.3rem 0;
+            transition: all 0.3s ease;
+        }
+
+        .footer-link:hover {
+            color: var(--primary-blue) !important;
+            transform: translateX(5px);
+        }
+
+        
+      
+
+        .footer-link:hover .link-icon {
+            opacity: 1;
+            margin-left: 8px;
+        }
+
+        .social-link {
+            color: #607d8b !important;
+            margin-right: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .social-link:hover {
+            color: var(--primary-blue) !important;
+            transform: translateY(-3px);
+        }
+
+        .newsletter-form .form-control:focus {
+            border-color: var(--primary-blue);
+            box-shadow: 0 0 0 0.2rem rgba(33, 150, 243, 0.25);
+        }
+           .hover-text-success {
+        transition: all 0.3s ease;
+    }
+    .hover-text-success:hover {
+        color: #28a745!important;
+        transform: translateY(-1px);
+    }
+   

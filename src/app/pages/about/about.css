@@ -1,0 +1,86 @@
+#banner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-image: url('/banner/b2.jpg');
+    width:100%;
+    height:30vh;
+    background-size: cover;
+    background-position: center;
+    color:#E3E6F3;
+    font-family: 'Playfair Display', serif;
+}
+#about-head{
+    display:flex;
+    align-items: center;
+}
+#about-head img{
+    width: 50%;
+    height: 400px;
+}
+#about-head div{
+    padding-left: 40px;
+}
+.section-p1{
+  padding: 40px 80px;
+}
+#feature .fe-box{
+  width: 180px;
+  text-align: center;
+  padding: 25px 15px;
+  box-shadow: 20px 20px 34px rgb(0,0,0,0.3);
+  border: 1px solid #cce7d0;
+  border-radius: 4px;
+  margin:15px 0;
+}
+#feature .fe-box:hover{
+  box-shadow: 10px 10px 54px rgb(70,62,221,0.1);
+
+}
+#feature .fe-box img{
+  width: 100%;
+  margin-bottom: 10px;
+}
+#feature .fe-box h6{
+  padding: 9px 8px 6px 8px;
+  line-height: 1;
+  border-radius: 4px;
+  color:#088178;
+  background-color: #fddde4;
+}
+#feature{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+#about-site{
+    text-align: center;
+     display: flex;
+     flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#about-site .video{
+    width: 70%;
+    height: 100%;
+    margin: 30px auto 0 auto;
+}
+#about-site .video video{
+    width: 100%;
+    height: 100%;
+    
+    border-radius: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.link {
+  cursor: pointer;
+  color: #007bff;
+  text-decoration: underline;
+}
+.link:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}

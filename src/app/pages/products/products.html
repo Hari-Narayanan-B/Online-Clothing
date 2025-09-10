@@ -1,0 +1,17 @@
+<section id="banner">
+    
+    <h2>#STAY @ HOME</h2>
+    <h4>Shop from the comfort of your home</h4>
+</section>
+<div class="text-center display-2 py-5">
+    <h1>Products</h1>
+  </div>
+  <div class="container">
+    <div class="row">
+      @for (item of item; track item.id) {
+        <div class="mb-4">
+          <app-cards [card]="item"> </app-cards>
+        </div>
+      }
+    </div>
+  </div>

@@ -1,0 +1,158 @@
+.home{
+    background-image: url('/home.png');
+    height: 90vh;
+    width: 100%;
+    background-size: cover;
+    background-position: top 25% right 0;
+    padding: 0 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+.home h4{
+  padding-bottom: 15px;
+}
+.home h1{
+  color:#088178;
+}
+.home button{
+  background-color: #088178;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+#banner {
+    margin: 40px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-image: url('/banner/banner.png');
+    width:100%;
+    height:30vh;
+    background-size: cover;
+    background-position: center;
+}
+#banner h4{
+    color: white;
+    font-size: 16px;
+}
+#banner h2{
+    color: white;
+    font-size: 30px;
+    padding: 10px 0;
+}
+#banner button{
+  background-color: #088178;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+#banner h2 span{
+    color: #ef3636;
+}
+.section-p1{
+  padding: 40px 80px;
+}
+#feature .fe-box{
+  width: 180px;
+  text-align: center;
+  padding: 25px 15px;
+  box-shadow: 20px 20px 34px rgb(0,0,0,0.3);
+  border: 1px solid #cce7d0;
+  border-radius: 4px;
+  margin:15px 0;
+}
+#feature .fe-box:hover{
+  box-shadow: 10px 10px 54px rgb(70,62,221,0.1);
+
+}
+#feature .fe-box img{
+  width: 100%;
+  margin-bottom: 10px;
+}
+#feature .fe-box h6{
+  padding: 9px 8px 6px 8px;
+  line-height: 1;
+  border-radius: 4px;
+  color:#088178;
+  background-color: #fddde4;
+}
+#feature{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+.link {
+  cursor: pointer;
+  color: #007bff;
+  text-decoration: underline;
+  color:white
+}
+.link:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+/* Poster Section Styles */
+#poster {
+  padding: 40px 80px;
+  margin: 40px 0;
+}
+
+#poster .row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+#poster .col {
+  flex: 1;
+  padding: 0 15px;
+}
+
+#poster .poster-box {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.5s ease, box-shadow 0.3s ease;
+}
+
+#poster .poster-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+#poster .poster-box img {
+  width: 100%;
+  display: block;
+  transition: transform 0.8s ease;
+}
+
+#poster .poster-box:hover img {
+  transform: scale(1.03);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  #poster {
+    padding: 20px;
+  }
+  
+  #poster .row {
+    flex-direction: column;
+  }
+  
+  #poster .col {
+    margin-bottom: 20px;
+  }
+}
